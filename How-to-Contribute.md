@@ -1,0 +1,54 @@
+There are many ways to contribute to the project: logging [bugs](<project issues link>new?assignees=&labels=&template=bug_report.md&title=), submitting [pull requests](<project pulls link>), reporting [issues](<project issues link>), and creating [suggestions](<project issues link>new?assignees=&labels=&template=feature_request.md&title=).
+
+If you'd like to contribute to the codebase, check out the [list of issues](<project issues link>) and fork the repository to address an issue (see below for instructions on getting the project running). Continue reading for detailed instructions on this.
+
+# Contributing Code
+If you want to understand how <project name> works or want to debug an issue, you'll want to get the source, run it, and make modifications. 
+
+## Dependencies 
+- [Git](https://git-scm.com/downloads)
+- [VS Code](https://code.visualstudio.com/download)
+
+## Setting Up Your Git Repository
+First, [fork](https://help.github.com/en/articles/fork-a-repo) the <project name> repository. You can fork using [this link](<project fork link>). 
+
+Clone your forked repository by running the command:  
+`git clone https://github.com/<USER_NAME>/<project name>.git`   
+where <USER_NAME> is replaced with your GitHub username and <project name> is the name of your project
+
+Configure your git repository to have access to the official repository by running:  
+`git remote add upstream <link to main github repo>`  
+In this command we created an alias, named 'upstream', to the official repository. 
+
+If you ever need to sync your forked repository with the official repository, run the commands:
+  1. `git fetch upstream` (checks to see if anything from the official repository has changed)
+  2. `git merge upstream/master` (merges those changes, if any)
+
+You are now set to make changes to the codebase. If you plan on contributing significant changes, please discuss with the assignee of the issue first before starting to work on the issue. 
+
+## Submitting Your Changes
+Once you have applied changes locally, you'll have to push your changes to your fork and submit a pull request for a code review. Mention the issue number and link it when creating a pull request.
+
+#### 1. To push your changes to your fork, first you'll have to ensure you have you changes committed locally.  
+
+You can do this by first staging the file(s) you made changes using the command `git add <FILE_NAME>`.  
+
+Next you'll want to commit your staged changes. Do this by running the command `git commit -m "replace this with a brief description of the changes that were made"`.  
+
+Finally, you can push (sync) your local changes with your remote fork by running `git push origin master`.
+
+#### 2. Once you have your local changes synced up with your remote fork, now you have to submit a pull request.  
+
+You can submit a pull request by navigating to your forked repository on your browser and clicking the `Pull request` button  
+  
+<img src="https://github.com/flow-thru/devops-design/blob/master/instructions/pull_request_button.png" alt="alt text" width="400">   
+  
+You then are greeted with a page that allows you to create the pull request. Ensure that the base repository is `CSUF-ACM/<project name>` and its base is `master`. Additionally ensure that the head repository is your fork and the compare is the branch you made changes on.   
+  
+<img src="https://github.com/flow-thru/devops-design/blob/master/instructions/create_pull_request.png" alt="alt text" width="600">  
+  
+Once you are done, click `Create pull request` and fill the description box with any necessary information.
+
+
+#### 3. Now that you're pull request is open, we'll review it, apply any changes if needed, and merge it to master  
+You can track progress of you pull request any time by visiting [<project name>'s Pull Request section](<link to pulls>)
