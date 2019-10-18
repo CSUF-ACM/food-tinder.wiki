@@ -17,7 +17,7 @@ Legend of annotations:
 - :x: Create a presentation that best demonstrates and explains the project and it's uses, what we learned, and how it can be extended
 
 #### Backend
-- :x: <insert goal here>
+- :x: insert goal here
 
 #### Frontend
-- :x: <insert goal here>
+- :x: insert goal here
