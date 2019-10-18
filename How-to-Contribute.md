@@ -1,4 +1,4 @@
-There are many ways to contribute to the project: logging [bugs](<project issues link>new?assignees=&labels=&template=bug_report.md&title=), submitting [pull requests](<project pulls link>), reporting [issues](<project issues link>), and creating [suggestions](<project issues link>new?assignees=&labels=&template=feature_request.md&title=).
+There are many ways to contribute to the project: logging [bugs](<project issues link>), submitting [pull requests](<project pulls link>), reporting [issues](<project issues link>), and creating [suggestions](<project issues link>).
 
 If you'd like to contribute to the codebase, check out the [list of issues](<project issues link>) and fork the repository to address an issue (see below for instructions on getting the project running). Continue reading for detailed instructions on this.
 
